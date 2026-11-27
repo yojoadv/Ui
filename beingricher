@@ -1,0 +1,16 @@
+setfpscap(20)
+getgenv().Config = {
+    ["Team"] = "Pirates",
+    ["Hop Near"] = false,
+    ["Yama"] = true,
+    ["Tushita"] = true,
+    ["Cursed Dual Katana"] = true,
+
+    ["Hop CDK"] = {
+        ["Raid Castle"] = true,
+        ["Soul Reaper"] = true,
+        ["Big Mom"] = true,
+    },
+}
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/mewAI36/occacbeta/refs/heads/main/Fully_CDK"))()
